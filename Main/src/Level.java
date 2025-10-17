@@ -5,7 +5,6 @@ public class Level {
     {
         return goalReached;
     }
-
     public void reachGoal()
     {
         goalReached = true;
@@ -18,9 +17,6 @@ public class Level {
     {
         points = p;
     }
-    public Level getLevel(int i)
-    {
-        if (i == 1) return
-        if (i == 1) return }
-}
+    }
+
 
