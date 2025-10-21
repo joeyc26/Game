@@ -36,19 +36,20 @@ public int getScore(){
     if (isBonus()) points *= 3;
     return points;
 }
-public void playManyTimes()
-{
-    System.out.println("Enter the number of points.");
-    Scanner s = new Scanner(System.in);
-    levelOne.setPoints(s.nextInt());
-    levelOne.reachGoal();
-    int max = 0;
-    int num;
-    while (num > 0)
-        playManyTimes();
-    int score = getScore();
-    if (score > max) max = score;
-    num--;
-    return max;
-}
+    public int playManyTimes(int num) {
+        Scanner s = new Scanner(System.in);
+        int max = 0;
+        for (int i = 1; i <= num; i++) {
+            System.out.println("Enter the number of points");
+            levelOne.setPoints(s.nextInt());
+            levelOne.reachGoal();
+
+            int score = getScore();
+            if (score > max) max = score;
+
+            System.out.println(score +" points");
+        }
+
+        return max;
+    }
 }
